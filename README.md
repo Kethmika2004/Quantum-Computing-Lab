@@ -22,20 +22,21 @@ I'm a Computer Science undergraduate building toward AI/ML engineering. Quantum 
 
 ## 📊 Progress
 
-| Section | Status | What's covered |
-|---|---|---|
-| ⚙️ Environment setup | ✅ Done | Qiskit, Qiskit Runtime, IBM Quantum account, local simulator |
-| 🧩 Fundamentals | 🚧 In progress | Superposition, measurement, Bell states, entanglement |
-| 🧮 Core algorithms | ⬜ Not started | Deutsch-Jozsa, Grover's, Shor's |
-| 🔄 NISQ algorithms | ⬜ Not started | VQE, QAOA |
-| 🖥️ Hardware experiments | ⬜ Not started | Real QPU runs, noise benchmarking |
-| 🚀 Flagship project | ⬜ Not started | Original applied project - TBD |
+| Section                 | Status        | What's covered                                               |
+| ----------------------- | ------------- | ------------------------------------------------------------ |
+| ⚙️ Environment setup    | ✅ Done        | Qiskit, Qiskit Runtime, IBM Quantum account, local simulator |
+| 🧩 Fundamentals          | 🚧 In progress | Superposition ✅, Bell states ✅, teleportation ⬜             |
+| 🧮 Core algorithms       | ⬜ Not started | Deutsch Jozsa, Grover's, Shor's                              |
+| 🔄 NISQ algorithms       | ⬜ Not started | VQE, QAOA                                                    |
+| 🖥️ Hardware experiments | ⬜ Not started | Real QPU runs, noise benchmarking                            |
+| 🚀 Flagship project      | ⬜ Not started | Original applied project - TBD                               |
 
 ---
 
 ## 📒 What's in here so far
 
-- 📓 [`01-fundamentals/hello_qubit.ipynb`](./01-fundamentals/hello_qubit.ipynb) - my first circuit: a single qubit in superposition, measured 1000 times to show the 50/50 probability distribution
+- 📓 [`01-fundamentals/hello_qubit.ipynb`](./01-fundamentals/hello_qubit.ipynb) - single qubit in superposition, measured 1000 times to show the 50/50 distribution
+- 🔗 [`01-fundamentals/bell_state.ipynb`](./01-fundamentals/bell_state.ipynb) - two entangled qubits, showing correlated measurement outcomes (only `00`/`11`, never `01`/`10`)
 
 ---
 
@@ -68,6 +69,9 @@ This project uses a dual license:
 
 ## 👤 Author
 
-**Yasandu Kethmika**
-🎓 Computer Science & Engineering, University of Moratuwa
+**K A D Yasandu Kethmika**
+
+🎓 B.Sc.(Hons.) Computer Science & Engineering (UG), University of Moratuwa
+
+
 🔗 GitHub: [@Kethmika2004](https://github.com/Kethmika2004)

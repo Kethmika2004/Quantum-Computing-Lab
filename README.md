@@ -25,8 +25,8 @@ I'm a Computer Science undergraduate building toward AI/ML engineering. Quantum 
 | Section                 | Status        | What's covered                                               |
 | ----------------------- | ------------- | ------------------------------------------------------------ |
 | ⚙️ Environment setup    | ✅ Done        | Qiskit, Qiskit Runtime, IBM Quantum account, local simulator |
-| 🧩 Fundamentals          | 🚧 In progress | Superposition ✅, Bell states ✅, teleportation ⬜             |
-| 🧮 Core algorithms       | ⬜ Not started | Deutsch Jozsa, Grover's, Shor's                              |
+| 🧩 Fundamentals          | ✅ Done        | Superposition, Bell states, entanglement, teleportation      |
+| 🧮 Core algorithms       | ⬜ Not started | Deutsch-Jozsa, Grover's, Shor's                              |
 | 🔄 NISQ algorithms       | ⬜ Not started | VQE, QAOA                                                    |
 | 🖥️ Hardware experiments | ⬜ Not started | Real QPU runs, noise benchmarking                            |
 | 🚀 Flagship project      | ⬜ Not started | Original applied project - TBD                               |
@@ -35,8 +35,9 @@ I'm a Computer Science undergraduate building toward AI/ML engineering. Quantum 
 
 ## 📒 What's in here so far
 
-- 📓 [`01-fundamentals/hello_qubit.ipynb`](./01-fundamentals/hello_qubit.ipynb) - single qubit in superposition, measured 1000 times to show the 50/50 distribution
-- 🔗 [`01-fundamentals/bell_state.ipynb`](./01-fundamentals/bell_state.ipynb) - two entangled qubits, showing correlated measurement outcomes (only `00`/`11`, never `01`/`10`)
+- 📓 [`01-fundamentals/hello_qubit.ipynb`](./01-fundamentals/hello_qubit.ipynb) — single qubit in superposition, measured 1000 times to show the 50/50 distribution
+- 🔗 [`01-fundamentals/bell_state.ipynb`](./01-fundamentals/bell_state.ipynb) — two entangled qubits, showing correlated measurement outcomes (only `00`/`11`, never `01`/`10`)
+- 🚀 [`01-fundamentals/quantum_teleportation.ipynb`](./01-fundamentals/quantum_teleportation.ipynb) — transferring a qubit's exact state using entanglement + classical communication
 
 ---
 

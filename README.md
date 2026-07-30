@@ -35,8 +35,8 @@ I'm a Computer Science undergraduate building toward AI/ML engineering. Quantum 
 
 ## 📒 What's in here so far
 
-- 📓 [`01-fundamentals/hello_qubit.ipynb`](./01-fundamentals/hello_qubit.ipynb) — single qubit in superposition, measured 1000 times to show the 50/50 distribution
-- 🔗 [`01-fundamentals/bell_state.ipynb`](./01-fundamentals/bell_state.ipynb) — two entangled qubits, showing correlated measurement outcomes (only `00`/`11`, never `01`/`10`)
+- 📓 [`01-fundamentals/hello_qubit.ipynb`](./01-fundamentals/hello_qubit.ipynb) - single qubit in superposition, measured 1000 times to show the 50/50 distribution
+- 🔗 [`01-fundamentals/bell_state.ipynb`](./01-fundamentals/bell_state.ipynb) - two entangled qubits, showing correlated measurement outcomes (only `00`/`11`, never `01`/`10`)
 
 ---
 

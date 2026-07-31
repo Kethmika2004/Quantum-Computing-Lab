@@ -70,7 +70,7 @@ This project uses a dual license:
 
 ## 👤 Author
 
-**K A D Yasandu Kethmika**
+**K A D Y Kethmika**
 
 🎓 B.Sc.(Hons.) Computer Science & Engineering (UG), University of Moratuwa
 

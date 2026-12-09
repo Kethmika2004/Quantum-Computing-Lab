@@ -1,6 +1,6 @@
 # ⚛️ Quantum Computing Lab
 
-**by Yasandu Kethmika**
+**by K A D Yasandu Kethmika**
 
 🧠 Learning quantum computing in public - from qubits to real quantum hardware, explained for anyone, built for engineers.
 
